@@ -207,7 +207,7 @@ hr {
 }
 
 .btn-group > .btn:hover, .btn-group-vertical > .btn:hover {
-    background-color: #0cbf0c;
+    background-color: #2ea33c;
     color: #fff;
 }
 .btn-group > .btn:hover a, .btn-group-vertical > .btn:hover a {
@@ -526,10 +526,10 @@ footer, footer ul li {
 
 
 .btn-outline-secondary:focus, .btn-outline-secondary.focus {
-    box-shadow: 0 0 0 0.2rem rgba(0, 179, 12, 0.32);
+    box-shadow: 0 0 0 0.2rem rgba(37, 177, 53, 0.32);
 }
 .btn-secondary:not(:disabled):not(.disabled):active:focus, .btn-secondary:not(:disabled):not(.disabled).active:focus, .show > .btn-secondary.dropdown-toggle:focus {
-    box-shadow: 0 0 0 0.1rem rgba(0, 181, 12, 0.28);
+    box-shadow: 0 0 0 0.1rem rgba(37, 177, 53, 0.28);
 }
 
 
@@ -1525,7 +1525,7 @@ body.dark-mode .btn-outline-secondary {
 }
 
 body.dark-mode .downloads-desktop .btn-outline-secondary {
-    background-color: #009f00;
+    background-color: #25b135;
 }
 
 body.dark-mode .btn-outline-secondary:hover {
@@ -1545,7 +1545,7 @@ body.dark-mode .downloads-desktop img, body.dark-mode .btn-outline-secondary .os
 }
 
 body.dark-mode .downloads-desktop .btn-outline-secondary:hover {
-    background-color: #0ab90a;
+    background-color: #2ea33c;
 }
 
 body.dark-mode .btn-outline-secondary .os-icon {
